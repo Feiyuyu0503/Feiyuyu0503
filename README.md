@@ -26,11 +26,11 @@
 <!-- waka-box start -->
 #### <a href="https://gist.github.com/df6c4963bb692da3966b4a6fefb19a13" target="_blank">📊 Weekly development breakdown</a>
 ```text
-Markdown   🕓 6h10m █████████████░░░░░░░░░░░░░░░ 46.5%
-Python     🕓 2h56m ██████▏░░░░░░░░░░░░░░░░░░░░░ 22.2%
-Other      🕓 1h28m ███░░░░░░░░░░░░░░░░░░░░░░░░░ 11.1%
-TOML       🕓 1h16m ██▋░░░░░░░░░░░░░░░░░░░░░░░░░  9.5%
-JSON       🕓 36m   █▎░░░░░░░░░░░░░░░░░░░░░░░░░░  4.6%
+Markdown   🕓 7h    ███████████▏░░░░░░░░░░░░░░░░ 39.7%
+Python     🕓 5h46m █████████▏░░░░░░░░░░░░░░░░░░ 32.8%
+TOML       🕓 2h11m ███▍░░░░░░░░░░░░░░░░░░░░░░░░ 12.4%
+Other      🕓 1h3m  █▋░░░░░░░░░░░░░░░░░░░░░░░░░░  6.0%
+JSON       🕓 36m   ▉░░░░░░░░░░░░░░░░░░░░░░░░░░░  3.4%
 ```
 <!-- Powered by https://github.com/YouEclipse/waka-box-go . -->
 <!-- waka-box end -->
